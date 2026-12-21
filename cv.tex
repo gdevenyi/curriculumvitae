@@ -410,16 +410,19 @@
  \textbf{McMaster University}, Hamilton, ON, Canada\\%
  \textsl{Laboratory Manager; Summer and Co-op Student Supervisor} \hfill \textbf{2009-05 -- 2014-05}
 
+ \textbf{ELCAN Optical Technologies (Raytheon)}, Midland, ON, Canada\\%
+ \textsl{Engineering Physics Co-op Student} \hfill \textbf{2005-05 -- 2006-08}
+
  \section{\mysidestyle{}Education}
  \textbf{McMaster University}, Hamilton, ON, Canada\\\vspace{2mm}%
  \textsl{Doctor of Philosophy --- Engineering Physics} \hfill \textbf{2014-06}\vspace{-3mm}\\\vspace{-1mm}%
  \begin{list2}
   \item Thesis : An Investigation into the Role of Energy and Symmetry at Epitaxial Interfaces
-  \item Adviser : Dr.~John S. Preston
+  \item Adviser : Dr.~John S. Preston \quad (Transferred directly from MASc, 2009-05)
  \end{list2}\vspace{-1.5mm}
  \textsl{Bachelor of Engineering --- Engineering Physics} \hfill \textbf{2007-05}\vspace{-3mm}\\\vspace{-1mm}
  \begin{list2}
-  \item Awarded with Distinction
+  \item Awarded with Distinction (Sixteen-Month Co-op Option)
  \end{list2}
 
  \section{\mysidestyle{}Bibliometrics}
@@ -467,10 +470,19 @@ Lead a team of full-stack developers, scientific programmers and system administ
 \swrepo{CoBrALab/optimized_antsMultivariateTemplateConstruction}{optimized\_antsMultivariateTemplateConstruction}%
  {multi-level unbiased template construction and deformation-based morphometry for animal and human MRI}%
  {\swstat{CoBrALab/optimized_antsMultivariateTemplateConstruction}{commits} of \swstat{CoBrALab/optimized_antsMultivariateTemplateConstruction}{totalcommits} commits; \swgh{CoBrALab/optimized_antsMultivariateTemplateConstruction}}
+\swrepo{CoBrALab/antsRegistration_affine_SyN}{antsRegistration\_affine\_SyN}%
+ {automated multi-octave physical-space affine and SyN registration pipeline for MINC and NIfTI across species}%
+ {\swstat{CoBrALab/antsRegistration_affine_SyN}{commits} of \swstat{CoBrALab/antsRegistration_affine_SyN}{totalcommits} commits; \swgh{CoBrALab/antsRegistration_affine_SyN}}
 \swrepo{CoBrALab/qbatch}{qbatch}%
  {Python tool to run command lists in parallel on SGE, Slurm, LSF and PBS clusters}%
  {\swstat{CoBrALab/qbatch}{commits} of \swstat{CoBrALab/qbatch}{totalcommits} commits; \swstat{CoBrALab/qbatch}{releases} releases;
   \swstat{pypi/qbatch}{month} PyPI downloads/month; \swgh{CoBrALab/qbatch}}
+\swrepo{CoBrALab/PyQC}{PyQC}%
+ {Python and Qt5 desktop GUI for rapid visual quality control of neuroimaging datasets}%
+ {\swstat{CoBrALab/PyQC}{commits} of \swstat{CoBrALab/PyQC}{totalcommits} commits; \swgh{CoBrALab/PyQC}}
+\swrepo{DouglasNeuroInformatics/cryomech_communicate}{cryomech\_communicate}%
+ {Python ModBus TCP telemetry client for Cryomech cryogenic helium compressors on MRI systems}%
+ {\swstat{DouglasNeuroInformatics/cryomech_communicate}{commits} of \swstat{DouglasNeuroInformatics/cryomech_communicate}{totalcommits} commits; \swgh{DouglasNeuroInformatics/cryomech_communicate}}
 \swrepo{CoBrALab/twolevel_ants_dbm}{twolevel\_ants\_dbm}%
  {longitudinal two-level deformation-based morphometry pipeline}%
  {\swstat{CoBrALab/twolevel_ants_dbm}{commits} of \swstat{CoBrALab/twolevel_ants_dbm}{totalcommits} commits; \swgh{CoBrALab/twolevel_ants_dbm}}
@@ -497,6 +509,9 @@ Lead a team of full-stack developers, scientific programmers and system administ
 \swrepo{BIC-MNI/minc-toolkit-v2}{minc-toolkit-v2}%
  {MINC image-processing toolkit and build system}%
  {Maintainer; contributor \#\swstat{BIC-MNI/minc-toolkit-v2}{rank} of \swstat{BIC-MNI/minc-toolkit-v2}{contributors}; \swgh{BIC-MNI/minc-toolkit-v2}}
+\swrepo{CoBrALab/pvraw}{pvraw}%
+ {Python library and CLI converting raw Bruker ParaVision MRI studies to NIfTI and BIDS with preserved acquisition affines}%
+ {Contributor \#\swstat{CoBrALab/pvraw}{rank} of \swstat{CoBrALab/pvraw}{contributors} (\swstat{CoBrALab/pvraw}{commits} commits); \swgh{CoBrALab/pvraw}}
 \swrepo{CoBrALab/RABIES}{RABIES}%
  {rodent fMRI preprocessing and data-quality platform}%
  {Contributor \#\swstat{CoBrALab/RABIES}{rank} of \swstat{CoBrALab/RABIES}{contributors}; \swgh{CoBrALab/RABIES}}
@@ -508,10 +523,13 @@ Lead a team of full-stack developers, scientific programmers and system administ
 \upstream{repo:InsightSoftwareConsortium/ITK}{ITK}, \upstream{repo:freesurfer/freesurfer}{FreeSurfer},
 \upstream{repo:nipreps/fmriprep}{fMRIPrep}, \upstream{repo:SimpleITK/SimpleITK}{SimpleITK},
 \upstream{repo:NIFTI-Imaging/nifti_clib}{NIfTI C library},
+\upstream{repo:isi-nmr/brukerapi-python}{brukerapi-python},
 \upstream{org:BIC-MNI+-repo:BIC-MNI/minc-toolkit-v2}{MINC libraries},
 \upstream{repo:Mouse-Imaging-Centre/RMINC}{RMINC}, \upstream{repo:aces/CIVET}{CIVET},
 \upstream{repo:aces/Loris}{LORIS}, \upstream{org:NeuroDesk}{Neurodesk},
-\upstream{repo:DeepLabCut/DeepLabCut}{DeepLabCut}, \upstream{repo:openzfs/zfs}{OpenZFS},
+\upstream{repo:DeepLabCut/DeepLabCut}{DeepLabCut},
+\upstream{repo:nvdriver/nvdriver}{nvdriver}, \upstream{repo:nbafrank/uvr}{uvr},
+\upstream{repo:openzfs/zfs}{OpenZFS},
 \upstream{repo:zlib-ng/zlib-ng}{zlib-ng}, \upstream{org:conda-forge}{conda-forge},
 \upstream{repo:swcarpentry/shell-novice}{Software Carpentry} (shell-novice maintainer, 2014--2022).
 
